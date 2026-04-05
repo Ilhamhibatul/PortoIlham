@@ -50,7 +50,7 @@ const Hero: React.FC = () => {
             >
               My Projects <ArrowRight size={20} />
             </a>
-            <a href="/CV_Ilham_Hibatul_Wafi_Software_Engineer.pdf" 
+            <a href="/(FIX ENG) CV GENERAL_Ilham Hibatul Wafi.pdf" 
             download="CV_Ilham_Hibatul_Wafi.pdf" 
             target="_blank" 
             rel="noopener noreferrer" 
